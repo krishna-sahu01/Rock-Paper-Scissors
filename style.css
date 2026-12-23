@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.Choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.Choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.Choice:hover {
+    cursor: pointer;
+    background-color: #081b31;
+    transform: scale(1.08);
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.Score-board {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+
+#User-score,
+#Comp-score {
+    font-size: 4rem;
+}
+
+.round-container {
+    margin-top: 2rem;
+    color: #081b31;
+}
+
+.msg-container {
+    margin-top: 3rem;
+}
+
+#msg {
+    background-color: #081b31;
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 15px;
+}
+
+.result-container {
+    margin-top: 2rem;
+}
+
+#result {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+#restart {
+    padding: 12px 30px;
+    background-color: #081b31;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: none;
+}
+
+#restart:hover {
+    background-color: green;
+}
+
+@media (max-width: 600px) {
+
+    .Choices {
+        gap: 1rem;
+        margin-top: 3rem;
+    }
+
+    .Choice {
+        height: 105px;
+        width: 105px;
+    }
+
+    img {
+        height: 95px;
+        width: 95px;
+    }
+
+    .Score-board {
+        gap: 3rem;
+    }
+
+    #msg {
+        font-size: 1rem;
+    }
+
+    #result {
+        font-size: 1.5rem;
+    }
+}
